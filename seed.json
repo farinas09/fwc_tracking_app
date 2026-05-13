@@ -1,0 +1,503 @@
+{
+    "version": 1,
+    "albumId": "fwc2026",
+    "albumName": "Mundial 2026",
+    "teams": [
+      {
+        "id": "fwc-section",
+        "name": "FWC",
+        "shortName": "FWC",
+        "sortOrder": 0,
+        "teams": [
+          {
+            "id": "fwc",
+            "name": "FIFA World Cup™",
+            "shortName": "FWC",
+            "stickers": {
+              "range": { "from": 0, "to": 19, "pad": 2, "globalIdPrefix": "fwc-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-a",
+        "name": "Grupo A",
+        "shortName": "A",
+        "sortOrder": 1,
+        "teams": [
+          {
+            "id": "mex",
+            "name": "México",
+            "shortName": "MEX",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "mex-" }
+            }
+          },
+          {
+            "id": "rsa",
+            "name": "Sudáfrica",
+            "shortName": "RSA",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "rsa-" }
+            }
+          },
+          {
+            "id": "kor",
+            "name": "Corea del Sur",
+            "shortName": "KOR",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "kor-" }
+            }
+          },
+          {
+            "id": "cze",
+            "name": "Chequia",
+            "shortName": "CZE",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "cze-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-b",
+        "name": "Grupo B",
+        "shortName": "B",
+        "sortOrder": 2,
+        "teams": [
+          {
+            "id": "can",
+            "name": "Canadá",
+            "shortName": "CAN",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "can-" }
+            }
+          },
+          {
+            "id": "bih",
+            "name": "Bosnia y Herzegovina",
+            "shortName": "BIH",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "bih-" }
+            }
+          },
+          {
+            "id": "qat",
+            "name": "Qatar",
+            "shortName": "QAT",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "qat-" }
+            }
+          },
+          {
+            "id": "sui",
+            "name": "Suiza",
+            "shortName": "SUI",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "sui-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-c",
+        "name": "Grupo C",
+        "shortName": "C",
+        "sortOrder": 3,
+        "teams": [
+          {
+            "id": "bra",
+            "name": "Brasil",
+            "shortName": "BRA",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "bra-" }
+            }
+          },
+          {
+            "id": "mar",
+            "name": "Marruecos",
+            "shortName": "MAR",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "mar-" }
+            }
+          },
+          {
+            "id": "hai",
+            "name": "Haití",
+            "shortName": "HAI",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "hai-" }
+            }
+          },
+          {
+            "id": "sco",
+            "name": "Escocia",
+            "shortName": "SCO",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "sco-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-d",
+        "name": "Grupo D",
+        "shortName": "D",
+        "sortOrder": 4,
+        "teams": [
+          {
+            "id": "usa",
+            "name": "Estados Unidos",
+            "shortName": "USA",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "usa-" }
+            }
+          },
+          {
+            "id": "par",
+            "name": "Paraguay",
+            "shortName": "PAR",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "par-" }
+            }
+          },
+          {
+            "id": "aus",
+            "name": "Australia",
+            "shortName": "AUS",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "aus-" }
+            }
+          },
+          {
+            "id": "tur",
+            "name": "Turquía",
+            "shortName": "TUR",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "tur-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-e",
+        "name": "Grupo E",
+        "shortName": "E",
+        "sortOrder": 5,
+        "teams": [
+          {
+            "id": "ger",
+            "name": "Alemania",
+            "shortName": "GER",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "ger-" }
+            }
+          },
+          {
+            "id": "cuw",
+            "name": "Curazao",
+            "shortName": "CUW",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "cuw-" }
+            }
+          },
+          {
+            "id": "civ",
+            "name": "Costa de Marfil",
+            "shortName": "CIV",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "civ-" }
+            }
+          },
+          {
+            "id": "ecu",
+            "name": "Ecuador",
+            "shortName": "ECU",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "ecu-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-f",
+        "name": "Grupo F",
+        "shortName": "F",
+        "sortOrder": 6,
+        "teams": [
+          {
+            "id": "ned",
+            "name": "Países Bajos",
+            "shortName": "NED",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "ned-" }
+            }
+          },
+          {
+            "id": "jpn",
+            "name": "Japón",
+            "shortName": "JPN",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "jpn-" }
+            }
+          },
+          {
+            "id": "swe",
+            "name": "Suecia",
+            "shortName": "SWE",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "swe-" }
+            }
+          },
+          {
+            "id": "tun",
+            "name": "Túnez",
+            "shortName": "TUN",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "tun-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-g",
+        "name": "Grupo G",
+        "shortName": "G",
+        "sortOrder": 7,
+        "teams": [
+          {
+            "id": "bel",
+            "name": "Bélgica",
+            "shortName": "BEL",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "bel-" }
+            }
+          },
+          {
+            "id": "irn",
+            "name": "Irán",
+            "shortName": "IRN",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "irn-" }
+            }
+          },
+          {
+            "id": "egy",
+            "name": "Egipto",
+            "shortName": "EGY",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "egy-" }
+            }
+          },
+          {
+            "id": "nzl",
+            "name": "Nueva Zelanda",
+            "shortName": "NZL",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "nzl-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-h",
+        "name": "Grupo H",
+        "shortName": "H",
+        "sortOrder": 8,
+        "teams": [
+          {
+            "id": "esp",
+            "name": "España",
+            "shortName": "ESP",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "esp-" }
+            }
+          },
+          {
+            "id": "uru",
+            "name": "Uruguay",
+            "shortName": "URU",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "uru-" }
+            }
+          },
+          {
+            "id": "ksa",
+            "name": "Arabia Saudí",
+            "shortName": "KSA",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "ksa-" }
+            }
+          },
+          {
+            "id": "cpv",
+            "name": "Cabo Verde",
+            "shortName": "CPV",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "cpv-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-i",
+        "name": "Grupo I",
+        "shortName": "I",
+        "sortOrder": 9,
+        "teams": [
+          {
+            "id": "fra",
+            "name": "Francia",
+            "shortName": "FRA",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "fra-" }
+            }
+          },
+          {
+            "id": "sen",
+            "name": "Senegal",
+            "shortName": "SEN",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "sen-" }
+            }
+          },
+          {
+            "id": "nor",
+            "name": "Noruega",
+            "shortName": "NOR",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "nor-" }
+            }
+          },
+          {
+            "id": "irq",
+            "name": "Irak",
+            "shortName": "IRQ",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "irq-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-j",
+        "name": "Grupo J",
+        "shortName": "J",
+        "sortOrder": 10,
+        "teams": [
+          {
+            "id": "arg",
+            "name": "Argentina",
+            "shortName": "ARG",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "arg-" }
+            }
+          },
+          {
+            "id": "aut",
+            "name": "Austria",
+            "shortName": "AUT",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "aut-" }
+            }
+          },
+          {
+            "id": "alg",
+            "name": "Argelia",
+            "shortName": "ALG",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "alg-" }
+            }
+          },
+          {
+            "id": "jor",
+            "name": "Jordania",
+            "shortName": "JOR",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "jor-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-k",
+        "name": "Grupo K",
+        "shortName": "K",
+        "sortOrder": 11,
+        "teams": [
+          {
+            "id": "por",
+            "name": "Portugal",
+            "shortName": "POR",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "por-" }
+            }
+          },
+          {
+            "id": "col",
+            "name": "Colombia",
+            "shortName": "COL",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "col-" }
+            }
+          },
+          {
+            "id": "uzb",
+            "name": "Uzbekistán",
+            "shortName": "UZB",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "uzb-" }
+            }
+          },
+          {
+            "id": "cod",
+            "name": "República Democrática del Congo",
+            "shortName": "COD",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "cod-" }
+            }
+          }
+        ]
+      },
+      {
+        "id": "group-l",
+        "name": "Grupo L",
+        "shortName": "L",
+        "sortOrder": 12,
+        "teams": [
+          {
+            "id": "eng",
+            "name": "Inglaterra",
+            "shortName": "ENG",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "eng-" }
+            }
+          },
+          {
+            "id": "cro",
+            "name": "Croacia",
+            "shortName": "CRO",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "cro-" }
+            }
+          },
+          {
+            "id": "pan",
+            "name": "Panamá",
+            "shortName": "PAN",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "pan-" }
+            }
+          },
+          {
+            "id": "gha",
+            "name": "Ghana",
+            "shortName": "GHA",
+            "stickers": {
+              "range": { "from": 1, "to": 20, "pad": 2, "globalIdPrefix": "gha-" }
+            }
+          }
+        ]
+      }
+    ]
+  }
