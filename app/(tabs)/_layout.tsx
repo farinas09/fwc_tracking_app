@@ -36,6 +36,7 @@ export default function TabLayout() {
         name="teams"
         options={{
           title: 'Por equipo',
+          headerShown: false,
           tabBarIcon: ({ color }) => <TabBarIcon name="list" color={color} />,
         }}
       />
